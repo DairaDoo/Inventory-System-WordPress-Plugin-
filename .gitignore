@@ -1,0 +1,11 @@
+# Docker
+*.log
+*.pid
+*.sock
+*.tmp
+*.swp
+.env
+
+# WordPress
+wp-content/cache/
+wp-content/uploads/
